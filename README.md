@@ -40,7 +40,7 @@ A dedicated `get_element` device function handles boundary conditions by returni
 ## How to Run
 
 ### Option 1: Jupyter Notebook (Google Colab)
-1. Open `10998973_Convolution2D.ipynb` in Google Colab.
+1. Open `Convolution2D_Tiling.ipynb` in Google Colab.
 2. Ensure the Runtime Type is set to **GPU**.
 3. Execute the cells to install the `nvcc4jupyter` plugin and run the benchmarks.
 
